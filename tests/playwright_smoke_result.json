@@ -1,0 +1,132 @@
+{
+ "url": "http://127.0.0.1:43061/reference/index.html",
+ "viewport": [
+  1280,
+  720
+ ],
+ "shots": [
+  {
+   "file": "01_title.png",
+   "bytes": 232404
+  },
+  {
+   "file": "02_build.png",
+   "bytes": 129707
+  },
+  {
+   "file": "03_wave_battle.png",
+   "bytes": 130931
+  },
+  {
+   "file": "04_boss.png",
+   "bytes": 157351
+  },
+  {
+   "file": "05_victory.png",
+   "bytes": 75202
+  }
+ ],
+ "checks": [
+  {
+   "name": "Phaser 3.90.0 loaded and booted a 1280x720 canvas",
+   "passed": true,
+   "detail": "{'hasPhaser': True, 'rev': '3.90.0', 'canvas': [1280, 720], 'state': None}"
+  },
+  {
+   "name": "mouse: BEGIN DEFENSE starts build phase with 300 gold",
+   "passed": true,
+   "detail": "gold=300"
+  },
+  {
+   "name": "mouse: clicking buildable cell places Pulse Coil and deducts65g",
+   "passed": true,
+   "detail": "gold=235"
+  },
+  {
+   "name": "keyboard 2/3 + mouse: frost at3,3 and mortar at4,3; gold40",
+   "passed": true,
+   "detail": "[('pulse', 4, 2), ('frost', 3, 3), ('mortar', 4, 3)]"
+  },
+  {
+   "name": "keyboard Space starts wave1",
+   "passed": true,
+   "detail": "combat"
+  },
+  {
+   "name": "real-time Phaser update advanced wave1 and towers dealt damage",
+   "passed": true,
+   "detail": "dmg=335 enemies=7 tick=112"
+  },
+  {
+   "name": "greedy reference has 10 towers built and 16 upgrades total before boss",
+   "passed": true,
+   "detail": "gold=38 towers=10 upg=16"
+  },
+  {
+   "name": "wave12 Leviathan Core on field, damaged to ~82% and still alive",
+   "passed": true,
+   "detail": "{'phase': 'combat', 'wave': 11, 'bossHp': 9502, 'enemies': 1, 'guard': 392}"
+  },
+  {
+   "name": "deterministic greedy reference reaches victory with published exact stats",
+   "passed": true,
+   "detail": "{'phase': 'victory', 'baseHp': 9, 'tick': 9554}"
+  },
+  {
+   "name": "no page errors",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "name": "no console errors",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "name": "all rendered PNGs exist and are > 30KB",
+   "passed": true,
+   "detail": "[('01_title.png', 232404), ('02_build.png', 129707), ('03_wave_battle.png', 130931), ('04_boss.png', 157351), ('05_victory.png', 75202)]"
+  }
+ ],
+ "console_errors": [],
+ "page_errors": [],
+ "browser_version": "160.0.8195.19",
+ "phaser_version": "3.90.0",
+ "canvas_box": {
+  "x": 0,
+  "y": 0,
+  "width": 1280,
+  "height": 720
+ },
+ "boss_snapshot": {
+  "phase": "combat",
+  "wave": 11,
+  "bossHp": 9502,
+  "enemies": 1,
+  "guard": 392
+ },
+ "final_stats": {
+  "kills": 197,
+  "killsByType": {
+   "scout": 65,
+   "runner": 90,
+   "brute": 24,
+   "weaver": 17,
+   "leviathan": 1
+  },
+  "leaked": 11,
+  "leaks": 9,
+  "goldEarned": 2751,
+  "damage": 70933,
+  "wavesCleared": 12,
+  "towersBuilt": 10,
+  "towersSold": 0,
+  "upgrades": 16
+ },
+ "final_base_hp": 9,
+ "final_ticks": 9554,
+ "final_towers": 10,
+ "passed": true,
+ "checks_total": 12,
+ "completed_at": "2026-12-26T13:12:01+0000"
+}

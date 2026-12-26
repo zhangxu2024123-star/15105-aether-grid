@@ -1,0 +1,20 @@
+INFO {'hasPhaser': True, 'rev': '3.90.0', 'canvas': [1280, 720], 'state': None}
+PASS Phaser 3.90.0 loaded and booted a 1280x720 canvas — {'hasPhaser': True, 'rev': '3.90.0', 'canvas': [1280, 720], 'state': None}
+SHOT 01_title.png 232404
+PASS mouse: BEGIN DEFENSE starts build phase with 300 gold — gold=300
+PASS mouse: clicking buildable cell places Pulse Coil and deducts65g — gold=235
+PASS keyboard 2/3 + mouse: frost at3,3 and mortar at4,3; gold40 — [('pulse', 4, 2), ('frost', 3, 3), ('mortar', 4, 3)]
+SHOT 02_build.png 129707
+PASS keyboard Space starts wave1 — combat
+PASS real-time Phaser update advanced wave1 and towers dealt damage — dmg=335 enemies=7 tick=112
+SHOT 03_wave_battle.png 130931
+PASS greedy reference has 10 towers built and 16 upgrades total before boss — gold=38 towers=10 upg=16
+BOSS {'phase': 'combat', 'wave': 11, 'bossHp': 9502, 'enemies': 1, 'guard': 392}
+PASS wave12 Leviathan Core on field, damaged to ~82% and still alive — {'phase': 'combat', 'wave': 11, 'bossHp': 9502, 'enemies': 1, 'guard': 392}
+SHOT 04_boss.png 157351
+PASS deterministic greedy reference reaches victory with published exact stats — {'phase': 'victory', 'baseHp': 9, 'tick': 9554}
+SHOT 05_victory.png 75202
+PASS no page errors
+PASS no console errors
+PASS all rendered PNGs exist and are > 30KB — [('01_title.png', 232404), ('02_build.png', 129707), ('03_wave_battle.png', 130931), ('04_boss.png', 157351), ('05_victory.png', 75202)]
+RESULT {"passed": true, "checks": 12, "shots": ["01_title.png", "02_build.png", "03_wave_battle.png", "04_boss.png", "05_victory.png"], "browser": "160.0.8195.19", "phaser": "3.90.0"}

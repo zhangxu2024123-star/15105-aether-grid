@@ -1,0 +1,109 @@
+{
+  "seed": 15105,
+  "phase": "victory",
+  "wave": 12,
+  "baseHp": 9,
+  "gold": 596,
+  "stats": {
+    "kills": 197,
+    "killsByType": {
+      "scout": 65,
+      "runner": 90,
+      "brute": 24,
+      "weaver": 17,
+      "leviathan": 1
+    },
+    "leaked": 11,
+    "leaks": 9,
+    "goldEarned": 2751,
+    "damage": 70933,
+    "wavesCleared": 12,
+    "towersBuilt": 10,
+    "towersSold": 0,
+    "upgrades": 16
+  },
+  "towers": [
+    {
+      "type": "pulse",
+      "level": 3,
+      "col": 4,
+      "row": 2,
+      "damage": 9189,
+      "kills": 29
+    },
+    {
+      "type": "frost",
+      "level": 3,
+      "col": 3,
+      "row": 3,
+      "damage": 13340,
+      "kills": 10
+    },
+    {
+      "type": "mortar",
+      "level": 3,
+      "col": 4,
+      "row": 3,
+      "damage": 19866,
+      "kills": 39
+    },
+    {
+      "type": "pulse",
+      "level": 3,
+      "col": 4,
+      "row": 5,
+      "damage": 4666,
+      "kills": 22
+    },
+    {
+      "type": "frost",
+      "level": 3,
+      "col": 10,
+      "row": 5,
+      "damage": 505,
+      "kills": 3
+    },
+    {
+      "type": "mortar",
+      "level": 2,
+      "col": 10,
+      "row": 4,
+      "damage": 2423,
+      "kills": 6
+    },
+    {
+      "type": "pulse",
+      "level": 2,
+      "col": 4,
+      "row": 6,
+      "damage": 2130,
+      "kills": 7
+    },
+    {
+      "type": "rail",
+      "level": 2,
+      "col": 6,
+      "row": 5,
+      "damage": 8777,
+      "kills": 42
+    },
+    {
+      "type": "rail",
+      "level": 2,
+      "col": 6,
+      "row": 3,
+      "damage": 7274,
+      "kills": 33
+    },
+    {
+      "type": "frost",
+      "level": 3,
+      "col": 6,
+      "row": 4,
+      "damage": 2763,
+      "kills": 6
+    }
+  ],
+  "ticks": 9554,
+  "totalSteps": 9554
+}
